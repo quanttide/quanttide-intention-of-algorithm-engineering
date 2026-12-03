@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased]
+
+### Removed
+
+- `incubation/index.md` — 算法自动孵化机制意图
+
+### Added
+
+- `index.md` — 从认识算法到改造算法（认识算法即生图模型讨论这类边界梳理）
+
 ## [0.1.0] - 2026-10-01
 
 ### 初始化

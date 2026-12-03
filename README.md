@@ -4,4 +4,4 @@
 
 ## 文档
 
-- `incubation/index.md` — 算法自动孵化机制意图
+- `index.md` — 从认识算法到改造算法
